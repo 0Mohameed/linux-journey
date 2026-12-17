@@ -41,8 +41,10 @@ date
 man date
 date +%d/%m/%Y
 date +"%Y-%m-%d %H:%M"
+
 1.4 pwd:
 pwd
+
 1.5 history:
 history
 !5
@@ -55,9 +57,11 @@ cd ..
 !4
 !!
 !1
+
 1.6 Complementary commands:
 whoami
 df -h
+
 1.7 rmdir:
 cd ~/universite
 rmdir licence
