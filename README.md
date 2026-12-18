@@ -19,6 +19,10 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 - [ ] Shell scripting (bash)
 - [ ] Networking basics
 
+## 📚 TPs
+- [TP1](tp1/): navigation, ls, date, history, rmdir
+- [TP2](tp2/): file management, links and permissions
+
 ## 📝 Log
 | Date | What I learned |
 |------|----------------|
