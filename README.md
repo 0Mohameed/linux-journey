@@ -12,7 +12,7 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 ## 🗺️ Roadmap
 - [x] Set up Linux (VM or dual boot)
 - [x] Basic commands (`ls`, `cd`, `cp`, `mv`, `rm`)
-- [ ] File permissions (`chmod`, `chown`)
+- [x] File permissions (`chmod`, `chown`)
 - [ ] Package management (`apt`)
 - [ ] Users and groups
 - [ ] Processes and services
@@ -24,6 +24,7 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 |------|----------------|
 | 2026-12-17 | Started this repo |
 | 2026-12-17 | TP1: navigation, ls, date, history, rmdir |
+| 2026-12-18 | TP2: file permissions, cp, mv, rm, links, chmod, umask |
 
 
 ## 🛠️ Tools
