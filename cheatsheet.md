@@ -141,3 +141,37 @@ cmd >> f                 # append
 chmod +x script.sh && ./script.sh
 ```
 - a space after `echo`, spaces inside `[ ... ]`, and `wc -l` uses the letter L.
+
+  
+## Redirections and pipes (TP4)
+```bash
+cmd > f                  # output to file (overwrite)
+cmd >> f                 # append
+cmd < f                  # input from file
+cmd 2> err.txt           # errors to file
+cmd > out.txt 2> err.txt # separate output and errors
+cmd1 | cmd2              # pipe
+```
+
+## find and grep (TP4)
+```bash
+find . -type f / -type d         # files / directories
+find /etc -type f -size +10k     # bigger than 10 KB
+find . -name '*.txt'             # always quote the pattern
+grep word f                      # search
+grep -i word f                   # ignore case
+grep -v word f                   # lines without it
+grep -n word f                   # with line numbers
+grep -c word f                   # count
+grep '^Les' f / grep 'source$' f # start / end of line
+```
+
+## Text filters (TP4)
+```bash
+wc -l / -w / -c f        # lines / words / bytes
+tr 'a-z' 'A-Z' < f       # upper case
+cut -d ' ' -f 2 f        # field 2, space-separated
+sort -r / -u / -n f      # reverse / unique / numeric
+sort f | uniq -c         # count each value
+sed 's/old/new/g'        # replace
+```
