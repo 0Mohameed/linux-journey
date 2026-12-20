@@ -79,3 +79,65 @@ umask 022                # restore default
 | 1 | execute (x) |
 
 - Default `umask 022`: files 644, directories 755.
+
+
+## Archives and compression (TP3)
+```bash
+tar -cvf a.tar dir       # create
+tar -tvf a.tar           # list
+tar -xvf a.tar           # extract
+tar -czvf a.tar.gz dir   # create + gzip
+tar -xzvf a.tar.gz       # extract a .tar.gz
+gzip f                   # compress (replaces the file)
+gunzip -k f.gz           # decompress, keep the .gz
+```
+| Option | Meaning |
+|---|---|
+| `-c` | create |
+| `-x` | extract |
+| `-t` | list |
+| `-z` | gzip |
+| `-f` | archive file name |
+| `-v` | verbose |
+
+## Users and groups (TP3)
+```bash
+sudo useradd -m -s /bin/bash user    # with home and bash
+sudo passwd user
+sudo usermod -s /bin/bash user       # change shell
+sudo usermod -l new old              # rename login only
+sudo usermod -g group user           # primary group
+sudo usermod -L user / -U user       # lock / unlock
+sudo userdel -r user                 # delete user and home
+sudo groupadd g
+sudo groupmod -n new old
+sudo gpasswd -a user g               # add to group
+sudo gpasswd -d user g               # remove from group
+id user
+```
+
+## Processes (TP3)
+```bash
+cmd &                    # run in background
+ps -p PID -o pid,comm    # PID and name
+ps -C name -o pid=       # PIDs of a given name
+kill PID                 # SIGTERM (polite stop)
+kill -9 PID              # SIGKILL (force)
+kill -0 PID              # test if the process exists
+$?                       # exit code of the last command
+```
+
+## Shell scripting (TP3)
+```bash
+#!/bin/bash
+if [ $# -eq 0 ]; then
+    echo "Usage: $0 PID"
+    exit 1
+fi
+VAR="$1"                 # no spaces around =
+echo "Today: $(date)"    # command substitution
+cmd > f                  # overwrite
+cmd >> f                 # append
+chmod +x script.sh && ./script.sh
+```
+- a space after `echo`, spaces inside `[ ... ]`, and `wc -l` uses the letter L.
