@@ -16,7 +16,7 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 - [x] Set up Linux (VM or dual boot)
 - [x] Basic commands (`ls`, `cd`, `cp`, `mv`, `rm`)
 - [x] File permissions (`chmod`, `chown`)
-- [x] Package management (`apt`)
+- [] Package management (`apt`)
 - [x] Users and groups
 - [x] Processes and services
 - [x] Shell scripting (bash)
