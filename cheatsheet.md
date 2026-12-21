@@ -175,3 +175,23 @@ sort -r / -u / -n f      # reverse / unique / numeric
 sort f | uniq -c         # count each value
 sed 's/old/new/g'        # replace
 ```
+
+
+## Package management (Lab 1)
+```bash
+sudo apt update                 # refresh the package list
+sudo apt upgrade                # upgrade installed packages
+apt search word                 # search
+apt show pkg                    # details and dependencies (q to quit)
+apt list --upgradable           # packages with a newer version
+sudo apt install pkg            # install
+sudo apt remove pkg             # remove, keep configuration
+sudo apt purge pkg              # remove with configuration
+sudo apt autoremove             # remove unused dependencies
+dpkg -l | grep pkg              # is it installed? (ii = yes)
+dpkg -L pkg                     # files installed by a package
+dpkg -S /path/file              # package owning a file
+dpkg -s pkg > /dev/null 2>&1    # test: exit code 0 if installed
+hash -r                         # forget remembered command paths
+```
+Logs: `/var/log/apt/history.log`, `/var/log/dpkg.log`. Repositories: `/etc/apt/sources.list.d/`.
