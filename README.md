@@ -13,6 +13,26 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 - `cheatsheet.md`: commands I want to remember
 
 
+## ⚡ Quick Reference
+
+The commands I use most. Full list in [cheatsheet.md](cheatsheet.md).
+
+| Topic | Commands |
+|---|---|
+| Navigation | `pwd` `cd` `ls -la` `tree` |
+| Files | `cp -i` `mv` `rm -r` `touch` `mkdir -p` |
+| Links | `ln` `ln -s` `ls -li` |
+| Permissions | `chmod 640 f` `umask` |
+| Redirections | `>` `>>` `<` `2>` `\|` |
+| Search | `find . -name '*.txt'` `grep -i -n word f` |
+| Text filters | `wc -l` `cut -d ' ' -f 2` `sort -n` `uniq -c` `sed 's/a/b/g'` |
+| Archives | `tar -czvf a.tar.gz dir` `tar -xzvf a.tar.gz` |
+| Users | `useradd -m -s /bin/bash` `usermod` `gpasswd -a` |
+| Processes | `cmd &` `ps -p PID` `kill PID` |
+| Packages | `apt update` `apt install` `apt purge` `dpkg -l` |
+| Network | `ip -br addr` `ping -c 4` `dig +short` `ss -tuln` `curl -I` |
+
+
 ## 🗺️ Roadmap
 
 - [x] Set up Linux (VM or dual boot)
@@ -22,7 +42,7 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 - [x] Users and groups
 - [x] Processes and services
 - [x] Shell scripting (bash)
-- [ ] Networking basics
+- [x] Networking basics
 
 
 ## 📚 TPs
@@ -38,6 +58,7 @@ This repo is where I document what I learn: notes, commands, and shell scripts.
 Practice exercises I wrote myself to master topics not covered in class.
 
 - [Lab 1](labs/lab1-package-management/): package management (apt, dpkg)
+- [Lab 2](labs/lab2-network-basics/): network basics (ip, ping, DNS, ports, curl, traceroute)
 
 
 ## 📝 Log
@@ -50,7 +71,7 @@ Practice exercises I wrote myself to master topics not covered in class.
 | 2026-12-20 | TP3: tar, gzip, users and groups, bash scripts, ps, kill |
 | 2026-12-20 | TP4: nano, redirections, find, grep, wc, cut, sort, sed |
 | 2026-12-21 | Lab 1: apt, dpkg, install, remove, purge, installer.sh |
-
+| 2026-12-25 | Lab 2: ip, ping, dig, ss, curl, traceroute, testreseau.sh |
 
 ## 🛠️ Tools
 Linux · Bash · Git
