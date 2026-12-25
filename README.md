@@ -40,7 +40,7 @@ The commands I use most. Full list in [cheatsheet.md](cheatsheet.md).
 - [x] File permissions (`chmod`, `chown`)
 - [x] Package management (`apt`)
 - [x] Users and groups
-- [x] Processes and services
+- [] Processes and services
 - [x] Shell scripting (bash)
 - [x] Networking basics
 
