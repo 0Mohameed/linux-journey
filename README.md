@@ -37,10 +37,11 @@ The commands I use most. Full list in [cheatsheet.md](cheatsheet.md).
 
 - [x] Set up Linux (VM or dual boot)
 - [x] Basic commands (`ls`, `cd`, `cp`, `mv`, `rm`)
-- [x] File permissions (`chmod`, `chown`)
-- [x] Package management (`apt`)
+- [x] File permissions (`chmod`, `umask`)
+- [x] Package management (`apt`, `dpkg`)
 - [x] Users and groups
-- [] Processes and services
+- [x] Processes (`ps`, `kill`)
+- [ ] Services (`systemctl`)
 - [x] Shell scripting (bash)
 - [x] Networking basics
 
