@@ -195,3 +195,25 @@ dpkg -s pkg > /dev/null 2>&1    # test: exit code 0 if installed
 hash -r                         # forget remembered command paths
 ```
 Logs: `/var/log/apt/history.log`, `/var/log/dpkg.log`. Repositories: `/etc/apt/sources.list.d/`.
+
+
+
+## Network basics (Lab 2)
+```bash
+hostname                        # machine name
+ip -br addr                     # IP addresses (short)
+ip route                        # routes, default gateway
+ping -c 4 host                  # connectivity test
+ping -c 1 -W 2 host             # one packet, 2 s timeout
+cat /etc/resolv.conf            # DNS server
+cat /etc/hosts                  # local names
+nslookup name / dig +short name # DNS lookup
+getent hosts name               # resolve like the system
+ss -tuln                        # listening ports
+python3 -m http.server 8080 &   # small web server
+curl -I URL                     # HTTP headers only
+curl -s URL | head -n 5         # silent, first lines
+curl -o file URL                # download to a file
+traceroute -m 8 host            # path to a host
+```
+Ports: SSH 22, HTTP 80, HTTPS 443, DNS 53. HTTP codes: 200 OK, 404 not found.
